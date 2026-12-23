@@ -1,6 +1,6 @@
 {
   "version": "9.9",
-  "url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/latest/download/Er-Corporation.exe",
+  "url": "https://github.com/eren-6c/UpdatesPanel/releases/download/1.2/Er-Corporation.rar",
   "exe": "Er-Corporation.exe",
   "mandatory": true,
   "notes": "Fixed Streamer/Hide Mode !,Added Engine Info Tab !"
